@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "React Developer",
+    "company": "Acme Tech",
+    "location": "Hyderabad",
+    "url": "https://example.com/jobs/1"
+  },
+  {
+    "id": 2,
+    "title": "Full-Stack Developer (React + FastAPI)",
+    "company": "Beta Labs",
+    "location": "Hyderabad",
+    "url": "https://example.com/jobs/2"
+  },
+  {
+    "id": 3,
+    "title": "GIS Frontend Developer",
+    "company": "GeoSoft",
+    "location": "Hyderabad",
+    "url": "https://example.com/jobs/3"
+  }
+]
